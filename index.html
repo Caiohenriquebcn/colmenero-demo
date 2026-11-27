@@ -325,10 +325,10 @@ h1,.head h2,.pick h2,.team h2,.claims h2{font-family:var(--font-s);font-weight:6
 
 .resenas{background:#fff}
 .resenas .top2{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
-.rtrack{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;-webkit-overflow-scrolling:touch}
+.rtrack{align-items:flex-start;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;-webkit-overflow-scrolling:touch}
 .rcard{flex:0 0 min(340px,82%);scroll-snap-align:start;border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg);display:flex;flex-direction:column;gap:12px}
 .rcard .st{color:#E0A100;letter-spacing:2px;font-size:17px}
-.rcard blockquote{margin:0;font-size:16px;line-height:1.55;color:var(--ink);flex:1}
+.rcard blockquote{white-space:pre-line;margin:0;font-size:16px;line-height:1.55;color:var(--ink);flex:1}
 .rcard .who2{font-weight:700;font-size:14.5px;color:var(--navy)}.rcard .who2 span{display:block;font-weight:400;color:var(--muted);font-size:13px}
 .rcard.vacia{border-style:dashed;background:#fff}
 .rcard.vacia blockquote{color:#9A9AA2;font-style:italic}
@@ -554,8 +554,8 @@ h1,.head h2,.pick h2,.team h2,.claims h2{font-family:var(--font-s);font-weight:6
 <section class="resenas" id="resenas" aria-labelledby="t-res">
   <div class="wrap">
     <div class="top2">
-      <div class="head" style="margin:0"><h2 id="t-res">Lo que dicen nuestros clientes</h2><p>Opiniones reales publicadas en Google.</p></div>
-      <a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&query=Colmenero+Asesores+Barcelona" target="_blank" rel="noopener">Ver todas en Google</a>
+      <div class="head" style="margin:0"><h2 id="t-res">Lo que dicen nuestros clientes</h2><p>Opiniones reales publicadas en Google: <b>4,6</b> de media en 15 reseñas.</p></div>
+      <a class="btn btn-line btn-sm" href="https://www.google.com/maps/place/Occident+-+Ag%C3%A8ncia+d%E2%80%99assegurances+Colmenero/@41.3837072,2.1456959,17z/data=!4m8!3m7!1s0x12a4a3729de08ac3:0x9fd03e1ecac69be3!8m2!3d41.3837072!4d2.1456959!9m1!1b1!16s%2Fg%2F11n5s1g3cj" target="_blank" rel="noopener">Ver todas en Google</a>
     </div>
     <div class="rtrack" id="rtrack" aria-live="polite"></div>
     <p class="rnota" id="rnota"></p>
@@ -737,8 +737,8 @@ h1,.head h2,.pick h2,.team h2,.claims h2{font-family:var(--font-s);font-weight:6
 })();
 </script>
 <script>
-/* Pegar aquí las reseñas reales (con permiso): {n:"Nombre A.", t:"Texto de la reseña", f:"hace 2 meses", e:5} */
-var RESENAS=[];
+/* Reseñas reales publicadas en Google (perfil de la agencia), copiadas tal cual */
+var RESENAS=[{"n": "Elisabeth HP", "t": "Somos administradores de fincas FINQUES HUERTAS y los recomiendo 100% , envías un email para aperturar siniestro y siempre responden rápido, gestionan los siniestros de forma rápida; a parte que te dan buen precio al trabajar directo con Catalana. Y eso es lo que buscamos los administradores, que te ayuden con la gestión integral de un siniestro y no tener que perseguir agentes para resolución de siniestros. Trato muy cercano, familiar, un 10!", "f": "Reseña en Google", "e": 5}, {"n": "Fernando Rodriguez Sendón", "t": "Profesionalidad, transparencia y excelente trato! Explican todos los beneficios de cada producto para que elijas el que mas te conviene. Un 10 para Dani, MariCarmen y Victor! Super recomendables!", "f": "Reseña en Google", "e": 5}, {"n": "SRT", "t": "Agradezco muchísimo la profesionalidad y la atención recibida por parte de Dani, Víctor y de M Carmen todas las veces que los hemos necesitado. Nos les recomendaron y nosotros también lo hacemos sin dudarlo. Un excelente servicio.", "f": "Reseña en Google · traducida del catalán", "e": 5}, {"n": "Joana GS", "t": "Me gustaría destacar la excelente atención recibida por Dani y, en general, también, al equipo de la Agencia de seguros Catalana Occidente de Entença. Cualquier duda que he tenido, Dani ha mostrado su profesionalidad, rapidez y amabilidad para gestionar, de forma eficiente, todas las demandas y ofreciéndome soluciones adaptadas a mis necesidades.\nAsí pues, recomiendo completamente esta aseguradora por su compromiso y calidad en el servicio.", "f": "Reseña en Google · traducida del catalán", "e": 5}, {"n": "Skinupbarcelona", "t": "Grandes profesionales , tengo todos mis seguros con ellos , salud , hogar , responsabilidad civil , Dani Víctor y Maricarmen son atentos y están siempre a tu disposición para resolver dudas y gestionar rápido lo mejor de todo es que tienen los mejores precios y la atención inmejorable", "f": "Reseña en Google", "e": 5}, {"n": "Eric Vega", "t": "Muy buena atención al cliente, siempre atento a resolver cualquier duda o aclaración, te sientes como uno más de la familia.", "f": "Reseña en Google", "e": 5}, {"n": "lidia Insua", "t": "Grandes profesionales. Tengo todos mis seguros con ellos y no dudo que están en las mejores manos.", "f": "Reseña en Google", "e": 5}, {"n": "Clara Pedraza Guardia", "t": "Es super amable y me ayuda mucho en mis dudas y me la aclara estoy super contenta", "f": "Reseña en Google", "e": 5}, {"n": "Esther Martinez", "t": "Excelente atención y muy profesionales.", "f": "Reseña en Google", "e": 5}, {"n": "Jordi Garcia Guerrero", "t": "Gran confianza", "f": "Reseña en Google", "e": 5}];
 (function(){
   var tr=document.getElementById('rtrack'),nota=document.getElementById('rnota');if(!tr)return;
   function stars(n){return '★★★★★'.slice(0,n)+'☆☆☆☆☆'.slice(0,5-n)}
